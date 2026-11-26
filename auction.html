@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Bidding Room | BIDORA</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="auction.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">BIDORA</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../member1/home.html">Explore Auctions (M1)</a></li>
+      <li><a href="auction.html" class="active">Live Bidding Room (M2)</a></li>
+      <li><a href="../member3/dashboard.html">Seller Dashboard (M3)</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="selector-row">
+      <label for="itemSwitcher">Switch Auction Item: </label>
+      <select id="itemSwitcher"></select>
+    </div>
+
+    <div class="bidding-layout">
+      <div class="item-details card">
+        <img id="itemImage" src="" alt="Auction Item">
+        <span id="itemCategory" class="badge"></span>
+        <h2 id="itemTitle"></h2>
+        <p class="timer-box">Time Left: <span id="countdown">Calculating...</span></p>
+        <p class="current-price">Highest Bid: <span id="currentBidAmount"></span></p>
+      </div>
+
+      <div class="bid-panel card">
+        <h3>Place Your Bid</h3>
+        <form id="bidForm">
+          <input type="text" id="bidderName" placeholder="Your Full Name" required>
+          <input type="number" id="bidAmount" placeholder="Enter Bid Amount (₹)" required>
+          <button type="submit" class="btn primary">Submit Bid</button>
+        </form>
+        <p id="bidMessage" class="message"></p>
+
+        <h4>Live Bid History</h4>
+        <ul id="bidHistoryList" class="history-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="../app.js"></script>
+  <script src="auction.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Auctions | BIDORA</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">BIDORA</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="home.html" class="active">Explore Auctions (M1)</a></li>
+      <li><a href="../member2/auction.html">Live Bidding Room (M2)</a></li>
+      <li><a href="../member3/dashboard.html">Seller Dashboard (M3)</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="filter-bar">
+      <input type="text" id="searchInput" placeholder="Search items by name...">
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Collectibles">Collectibles</option>
+        <option value="Sports">Sports</option>
+        <option value="Art">Art</option>
+      </select>
+    </div>
+
+    <div id="auctionGrid" class="auction-grid">
+      <!-- Populated dynamically by home.js -->
+    </div>
+  </div>
+
+  <script src="../app.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

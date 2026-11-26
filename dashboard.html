@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seller Dashboard | BIDORA</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">BIDORA</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../member1/home.html">Explore Auctions (M1)</a></li>
+      <li><a href="../member2/auction.html">Live Bidding Room (M2)</a></li>
+      <li><a href="dashboard.html" class="active">Seller Dashboard (M3)</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="stats-grid">
+      <div class="card stat-card">
+        <h4>Active Auctions</h4>
+        <p id="totalItems">0</p>
+      </div>
+      <div class="card stat-card">
+        <h4>Total Bid Volume</h4>
+        <p id="totalVolume">₹0</p>
+      </div>
+    </div>
+
+    <div class="dashboard-layout">
+      <div class="card">
+        <h3>Create New Auction</h3>
+        <form id="createAuctionForm">
+          <input type="text" id="title" placeholder="Item Title (e.g., iPhone 15 Pro)" required>
+          <select id="category" required>
+            <option value="Electronics">Electronics</option>
+            <option value="Collectibles">Collectibles</option>
+            <option value="Sports">Sports</option>
+            <option value="Art">Art</option>
+          </select>
+          <input type="number" id="startingPrice" placeholder="Starting Bid Price (₹)" required>
+          <input type="number" id="durationHours" placeholder="Duration in Hours (e.g., 24)" min="1" required>
+          <input type="url" id="imageUrl" placeholder="Image URL (optional)">
+          <button type="submit" class="btn primary">Publish Auction</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Manage Listings</h3>
+        <table class="listings-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Category</th>
+              <th>Current Bid</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="listingsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="../app.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>
